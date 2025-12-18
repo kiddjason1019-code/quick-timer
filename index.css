@@ -116,3 +116,37 @@ body {
   top: 10px;
   left: 10px;
 }
+#usagi-bike {
+  position: absolute;
+  bottom: 80px;
+  left: -25vw;
+  width: 220px;
+  max-width: 32vw;
+  height: auto;
+  z-index: 2;
+  pointer-events: none;
+  -webkit-animation: ride-across 14s linear infinite;
+          animation: ride-across 14s linear infinite;
+  -webkit-filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35));
+          filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35));
+}
+@-webkit-keyframes ride-across {
+  0% {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+  }
+  100% {
+    -webkit-transform: translateX(160vw);
+            transform: translateX(160vw);
+  }
+}
+@keyframes ride-across {
+  0% {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+  }
+  100% {
+    -webkit-transform: translateX(160vw);
+            transform: translateX(160vw);
+  }
+}

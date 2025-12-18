@@ -77,3 +77,21 @@ html, body
   position: absolute
   top: 10px
   left: 10px
+
+#usagi-bike
+  position: absolute
+  bottom: 80px
+  left: -25vw
+  width: 220px
+  max-width: 32vw
+  height: auto
+  z-index: 2
+  pointer-events: none
+  animation: ride-across 14s linear infinite
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35))
+
+@keyframes ride-across
+  0%
+    transform: translateX(0)
+  100%
+    transform: translateX(160vw)
